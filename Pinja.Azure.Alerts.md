@@ -1,1 +1,1 @@
-- Default alerts documentation: <./default-alerts.md>
+- Default alerts documentation: [./default-alerts.md](./default-alerts.md)
