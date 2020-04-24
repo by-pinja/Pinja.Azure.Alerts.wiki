@@ -8,7 +8,7 @@ schema: 2.0.0
 # Get-DefaultAlertRules
 
 ## SYNOPSIS
-Generate good default alerts for environments.
+Provide good default alert rules for environments.
 
 ## SYNTAX
 
@@ -17,7 +17,7 @@ Get-DefaultAlertRules [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Generate good default alerts for environments.
+Provide good default alert rules for environments.
 This will evolve over time to match future needs and upcoming resource types.
 
 This method works as entrypoint to create more specific alerting setup when needed.
