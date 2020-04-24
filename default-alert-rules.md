@@ -7,7 +7,7 @@ These alerts are tried used as good baseline default for all matching resources.
 | ResourceType         | Microsoft.Web/Sites              |
 | Description          | Too many server errors!               |
 | AlertValidationSteps | https://todo/Insights+-+Server+errors      |
-| AlertFixSteps        | https://todo/Fixing+web+app             |
+| AlertFixSteps        | https://github.com/by-pinja/Pinja.Azure.Alerts/blob/master/doc/WebAppFixes.md             |
 | Criteria             | New-AzMetricAlertRuleV2Criteria -MetricName 'Http5xx' -TimeAggregation Total -Operator GreaterThan -Threshold 5  |
 | Severity     | Warning          |
 
@@ -17,7 +17,7 @@ These alerts are tried used as good baseline default for all matching resources.
 | ResourceType         | Microsoft.Web/Sites              |
 | Description          | Way too many server errors!               |
 | AlertValidationSteps | https://todo/Insights+-+Server+errors      |
-| AlertFixSteps        | https://todo/Fixing+web+app             |
+| AlertFixSteps        | https://github.com/by-pinja/Pinja.Azure.Alerts/blob/master/doc/WebAppFixes.md             |
 | Criteria             | New-AzMetricAlertRuleV2Criteria -MetricName 'Http5xx' -TimeAggregation Total -Operator GreaterThan -Threshold 100  |
 | Severity     | Critical          |
 
@@ -67,7 +67,7 @@ These alerts are tried used as good baseline default for all matching resources.
 | ResourceType         | Microsoft.Sql/servers/databases              |
 | Description          | SQL storage space is getting low!               |
 | AlertValidationSteps |       |
-| AlertFixSteps        | https://todo/Database+-+Storage+size             |
+| AlertFixSteps        | https://github.com/by-pinja/Pinja.Azure.Alerts/blob/master/doc/SqlServerStorageSize.md             |
 | Criteria             | New-AzMetricAlertRuleV2Criteria -MetricName 'storage_percent' -TimeAggregation Average -Operator GreaterThan -Threshold 80  |
 | Severity     | Error          |
 
@@ -107,7 +107,7 @@ These alerts are tried used as good baseline default for all matching resources.
 | ResourceType         | Microsoft.Insights/webtests              |
 | Description          | Web app didn't respond multiple times in timely manner!               |
 | AlertValidationSteps | https://todo/Insights+-+Server+errors      |
-| AlertFixSteps        | https://todo/Fixing+web+app             |
+| AlertFixSteps        | https://github.com/by-pinja/Pinja.Azure.Alerts/blob/master/doc/WebAppFixes.md             |
 | Criteria             | New-AzMetricAlertRuleV2DimensionSelection -DimensionName "availabilityResult/name" -ValuesToInclude $($_.Name)                 New-AzMetricAlertRuleV2Criteria -MetricName "availabilityResults/availabilityPercentage" -TimeAggregation Average -Operator LessThan -Threshold 90  |
 | Severity     | Critical          |
 
